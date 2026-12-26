@@ -1,0 +1,27 @@
+name: Swift checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: macos-26
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check app metadata and build script
+        run: |
+          plutil -lint Info.plist
+          sh -n build-app.sh
+      - name: Test the Xcode project
+        run: xcodebuild test -project Kev.xcodeproj -scheme Kev -destination 'platform=macOS'
+      - name: Build and verify app bundle
+        run: ./build-app.sh -c release

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleExecutable</key><string>Kev</string>
+    <key>CFBundleIdentifier</key><string>dev.kev.presenter</string>
+    <key>CFBundleName</key><string>Kev</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>0.2.11</string>
+    <key>CFBundleVersion</key><string>13</string>
+    <key>LSMinimumSystemVersion</key><string>26.0</string>
+    <key>NSAppleEventsUsageDescription</key><string>Kev reads the current slide's presenter notes and advances your Keynote slideshow.</string>
+    <key>NSMicrophoneUsageDescription</key><string>Kev listens for the end of your presenter notes.</string>
+    <key>NSSpeechRecognitionUsageDescription</key><string>Kev transcribes your speech on this Mac to follow your presenter notes.</string>
+</dict>
+</plist>
