@@ -1,14 +1,15 @@
 // !$*UTF8*$!
 {
 	archiveVersion = 1;
-	classes = {};
+	classes = {
+	};
 	objectVersion = 77;
 	objects = {
 
 /* Begin PBXContainerItemProxy section */
-		3D7146F7E28ABE5EBA0BC527 /* Kev proxy */ = {
+		3D7146F7E28ABE5EBA0BC527 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = 82C7F9C17FEB5E152F08443B /* Project */;
+			containerPortal = 82C7F9C17FEB5E152F08443B /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 7DF9798DE296F431128FC253;
 			remoteInfo = Kev;
@@ -16,64 +17,44 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		2DDA07B7A8B19CF850037FFB /* Info.plist */ = {
-			isa = PBXFileReference;
-			lastKnownFileType = text.plist.xml;
-			path = Info.plist;
-			sourceTree = "<group>";
-		};
-		19E258E9F6258E52182A3FA0 /* README.md */ = {
-			isa = PBXFileReference;
-			lastKnownFileType = net.daringfireball.markdown;
-			path = README.md;
-			sourceTree = "<group>";
-		};
-		1200C35759FFED5C876BCF21 /* Kev.app */ = {
-			isa = PBXFileReference;
-			explicitFileType = wrapper.application;
-			includeInIndex = 0;
-			path = Kev.app;
-			sourceTree = BUILT_PRODUCTS_DIR;
-		};
-		C34CBFAEF56BE225978213C8 /* KevTests.xctest */ = {
-			isa = PBXFileReference;
-			explicitFileType = wrapper.cfbundle;
-			includeInIndex = 0;
-			path = KevTests.xctest;
-			sourceTree = BUILT_PRODUCTS_DIR;
-		};
+		1200C35759FFED5C876BCF21 /* Kev.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Kev.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		19E258E9F6258E52182A3FA0 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		2DDA07B7A8B19CF850037FFB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C34CBFAEF56BE225978213C8 /* KevTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KevTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		C59EC000D7B1FB2CAA0CD71D /* Sources */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Sources;
-			sourceTree = "<group>";
-		};
 		47E161CBAFD31750F5758565 /* Tests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = Tests;
 			sourceTree = "<group>";
 		};
+		C59EC000D7B1FB2CAA0CD71D /* Sources */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Sources;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		F2E2ED4DEADF3CBCC90CD9CC /* Kev Frameworks */ = {
+		A53D4C4C838E36473A027F20 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
-			files = ();
+			files = (
+			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		A53D4C4C838E36473A027F20 /* KevTests Frameworks */ = {
+		F2E2ED4DEADF3CBCC90CD9CC /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
-			files = ();
+			files = (
+			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		9D9722C09C201D2BA95744EF /* Main group */ = {
+		9D9722C09C201D2BA95744EF = {
 			isa = PBXGroup;
 			children = (
 				C59EC000D7B1FB2CAA0CD71D /* Sources */,
@@ -98,14 +79,16 @@
 /* Begin PBXNativeTarget section */
 		7DF9798DE296F431128FC253 /* Kev */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = AF5FFC7516C06E4A33874063 /* Kev configurations */;
+			buildConfigurationList = AF5FFC7516C06E4A33874063 /* Build configuration list for PBXNativeTarget "Kev" */;
 			buildPhases = (
-				7C34C39F7BC629066A7CC7C9 /* Kev Sources */,
-				F2E2ED4DEADF3CBCC90CD9CC /* Kev Frameworks */,
-				632D77DB5F2F92FD811ED8E4 /* Kev Resources */,
+				7C34C39F7BC629066A7CC7C9 /* Sources */,
+				F2E2ED4DEADF3CBCC90CD9CC /* Frameworks */,
+				632D77DB5F2F92FD811ED8E4 /* Resources */,
 			);
-			buildRules = ();
-			dependencies = ();
+			buildRules = (
+			);
+			dependencies = (
+			);
 			fileSystemSynchronizedGroups = (
 				C59EC000D7B1FB2CAA0CD71D /* Sources */,
 			);
@@ -116,15 +99,16 @@
 		};
 		CE6099C089439A46E14CACB7 /* KevTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 392065876DBD3EAE48E5C996 /* KevTests configurations */;
+			buildConfigurationList = 392065876DBD3EAE48E5C996 /* Build configuration list for PBXNativeTarget "KevTests" */;
 			buildPhases = (
-				22F3EAA8CA001FCAB13E902A /* KevTests Sources */,
-				A53D4C4C838E36473A027F20 /* KevTests Frameworks */,
-				FDCE80C09CDA577DE8DC92A7 /* KevTests Resources */,
+				22F3EAA8CA001FCAB13E902A /* Sources */,
+				A53D4C4C838E36473A027F20 /* Frameworks */,
+				FDCE80C09CDA577DE8DC92A7 /* Resources */,
 			);
-			buildRules = ();
+			buildRules = (
+			);
 			dependencies = (
-				A00306FF287A19001775F25A /* Kev dependency */,
+				A00306FF287A19001775F25A /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				47E161CBAFD31750F5758565 /* Tests */,
@@ -137,22 +121,30 @@
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		82C7F9C17FEB5E152F08443B /* Project */ = {
+		82C7F9C17FEB5E152F08443B /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
 				LastSwiftUpdateCheck = 2600;
 				LastUpgradeCheck = 2600;
 				TargetAttributes = {
-					7DF9798DE296F431128FC253 = { CreatedOnToolsVersion = 26.0; };
-					CE6099C089439A46E14CACB7 = { CreatedOnToolsVersion = 26.0; TestTargetID = 7DF9798DE296F431128FC253; };
+					7DF9798DE296F431128FC253 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+					CE6099C089439A46E14CACB7 = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = 7DF9798DE296F431128FC253;
+					};
 				};
 			};
-			buildConfigurationList = CB6AA8AAF623582ED0335414 /* Project configurations */;
+			buildConfigurationList = CB6AA8AAF623582ED0335414 /* Build configuration list for PBXProject "Kev" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
-			knownRegions = (en, Base,);
-			mainGroup = 9D9722C09C201D2BA95744EF /* Main group */;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 9D9722C09C201D2BA95744EF;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
 			productRefGroup = D23953C6A0A85BBAA8171656 /* Products */;
@@ -166,159 +158,177 @@
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		632D77DB5F2F92FD811ED8E4 /* Kev Resources */ = {
+		632D77DB5F2F92FD811ED8E4 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
-			files = ();
+			files = (
+			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		FDCE80C09CDA577DE8DC92A7 /* KevTests Resources */ = {
+		FDCE80C09CDA577DE8DC92A7 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
-			files = ();
+			files = (
+			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		7C34C39F7BC629066A7CC7C9 /* Kev Sources */ = {
+		22F3EAA8CA001FCAB13E902A /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
-			files = ();
+			files = (
+			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		22F3EAA8CA001FCAB13E902A /* KevTests Sources */ = {
+		7C34C39F7BC629066A7CC7C9 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
-			files = ();
+			files = (
+			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		A00306FF287A19001775F25A /* Kev dependency */ = {
+		A00306FF287A19001775F25A /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 7DF9798DE296F431128FC253 /* Kev */;
-			targetProxy = 3D7146F7E28ABE5EBA0BC527 /* Kev proxy */;
+			targetProxy = 3D7146F7E28ABE5EBA0BC527 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		FA35A843F420D024E1C799E0 /* Project Debug */ = {
+		25A06BDBB638C793F975AE2B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.kev.presenter;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		5E9EE7E8EEBB5761C91F0C58 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.kev.presenter.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Kev.app/Contents/MacOS/Kev";
+			};
+			name = Release;
+		};
+		8CB6AD2EAA7DE3524010BFF8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.kev.presenter;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		8DE51A610FB9E183F0A29D5F /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				SDKROOT = macosx;
-				SWIFT_VERSION = 6.0;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				SWIFT_STRICT_CONCURRENCY = complete;
-				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		A5921990EA7BECCAA386FC0B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.kev.presenter.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Kev.app/Contents/MacOS/Kev";
+			};
+			name = Debug;
+		};
+		FA35A843F420D024E1C799E0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_TESTABILITY = YES;
-				ONLY_ACTIVE_ARCH = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
-			};
-			name = Debug;
-		};
-		8DE51A610FB9E183F0A29D5F /* Project Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
 				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = macosx;
-				SWIFT_VERSION = 6.0;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_STRICT_CONCURRENCY = complete;
-				SWIFT_OPTIMIZATION_LEVEL = "-O";
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				SWIFT_COMPILATION_MODE = wholemodule;
-			};
-			name = Release;
-		};
-		8CB6AD2EAA7DE3524010BFF8 /* Kev Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				CODE_SIGN_IDENTITY = "-";
-				CODE_SIGN_STYLE = Manual;
-				PRODUCT_BUNDLE_IDENTIFIER = dev.kev.presenter;
-				INFOPLIST_FILE = Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				SWIFT_VERSION = 6.0;
 			};
 			name = Debug;
-		};
-		25A06BDBB638C793F975AE2B /* Kev Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				CODE_SIGN_IDENTITY = "-";
-				CODE_SIGN_STYLE = Manual;
-				PRODUCT_BUNDLE_IDENTIFIER = dev.kev.presenter;
-				INFOPLIST_FILE = Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
-			};
-			name = Release;
-		};
-		A5921990EA7BECCAA386FC0B /* KevTests Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				CODE_SIGN_IDENTITY = "-";
-				CODE_SIGN_STYLE = Manual;
-				PRODUCT_BUNDLE_IDENTIFIER = dev.kev.presenter.tests;
-				GENERATE_INFOPLIST_FILE = YES;
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Kev.app/Contents/MacOS/Kev";
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @loader_path/../Frameworks";
-			};
-			name = Debug;
-		};
-		5E9EE7E8EEBB5761C91F0C58 /* KevTests Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				CODE_SIGN_IDENTITY = "-";
-				CODE_SIGN_STYLE = Manual;
-				PRODUCT_BUNDLE_IDENTIFIER = dev.kev.presenter.tests;
-				GENERATE_INFOPLIST_FILE = YES;
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Kev.app/Contents/MacOS/Kev";
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @loader_path/../Frameworks";
-			};
-			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		CB6AA8AAF623582ED0335414 /* Project configurations */ = {
+		392065876DBD3EAE48E5C996 /* Build configuration list for PBXNativeTarget "KevTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				FA35A843F420D024E1C799E0 /* Project Debug */,
-				8DE51A610FB9E183F0A29D5F /* Project Release */,
+				A5921990EA7BECCAA386FC0B /* Debug */,
+				5E9EE7E8EEBB5761C91F0C58 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		AF5FFC7516C06E4A33874063 /* Kev configurations */ = {
+		AF5FFC7516C06E4A33874063 /* Build configuration list for PBXNativeTarget "Kev" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				8CB6AD2EAA7DE3524010BFF8 /* Kev Debug */,
-				25A06BDBB638C793F975AE2B /* Kev Release */,
+				8CB6AD2EAA7DE3524010BFF8 /* Debug */,
+				25A06BDBB638C793F975AE2B /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		392065876DBD3EAE48E5C996 /* KevTests configurations */ = {
+		CB6AA8AAF623582ED0335414 /* Build configuration list for PBXProject "Kev" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				A5921990EA7BECCAA386FC0B /* KevTests Debug */,
-				5E9EE7E8EEBB5761C91F0C58 /* KevTests Release */,
+				FA35A843F420D024E1C799E0 /* Debug */,
+				8DE51A610FB9E183F0A29D5F /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = 82C7F9C17FEB5E152F08443B /* Project */;
+	rootObject = 82C7F9C17FEB5E152F08443B /* Project object */;
 }
