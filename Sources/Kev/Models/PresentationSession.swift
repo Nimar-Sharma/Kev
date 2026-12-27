@@ -16,6 +16,10 @@ struct PresentationSession {
     var triggered = false
     var lastChecked = ""
 
+    init(slide: Slide?) {
+        self.slide = slide
+    }
+
     var progress: NotesFollower.Progress { follower.progress }
     var wordCount: Int { NotesFollower.words(slide?.notes ?? "").count }
 
